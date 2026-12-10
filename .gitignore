@@ -1,0 +1,16 @@
+# Compiled executables
+line_editor
+line_editor.exe
+test_editor
+test_editor.exe
+
+# Test-created documents
+tests/*.tmp.txt
+
+# Common editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
